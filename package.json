@@ -1,0 +1,12 @@
+{
+  "name": "barbershop-uz",
+  "version": "1.0.0",
+  "description": "BarberPro Studio Website",
+  "scripts": {
+    "build": "tailwindcss -i ./input.css -o ./styles.css",
+    "watch": "tailwindcss -i ./input.css -o ./styles.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.3.0"
+  }
+}
